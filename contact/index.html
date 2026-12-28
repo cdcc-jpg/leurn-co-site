@@ -164,6 +164,7 @@
             <div class="field">
               <label for="contactTopic">Topic</label>
               <select id="contactTopic" name="topic">
+                <option value="General Enquiry">General Enquiry</option>
                 <option value="Schema Audit">Schema Audit</option>
                 <option value="Domain Ontology Build">Domain Ontology Build</option>
                 <option value="OBDA Legacy SQL">OBDA Legacy SQL</option>
@@ -324,15 +325,59 @@
 
           const subject = `[Leurn Enquiry] ${topic}${org ? ` (${org})` : ''}`;
           const body = `Name: ${name}\nWork email: ${email}\nOrganisation: ${org || 'Not specified'}\nTopic: ${topic}\n\n${message}`;
-          const mailto = `mailto:clement.dhollande@leurn.co?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          const to = 'clement.dhollande@leurn.co';
+          const mailto = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(to)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          const outlookUrl = `https://outlook.office.com/mail/deeplink/compose?to=${encodeURIComponent(to)}&subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
-          const summary = document.createElement('span');
-          summary.textContent = `Draft ready for ${name}${org ? ` (${org})` : ''} regarding ${topic}. Review and send directly from your mail client: `;
-          const link = document.createElement('a');
-          link.href = mailto;
-          link.className = 'inline-gold-link';
-          link.textContent = 'Open pre-filled email draft \u2192';
-          feedback.replaceChildren(summary, link);
+          const summary = document.createElement('div');
+          summary.textContent = `Ready to send your message to ${to}. Open it in your mail client or copy what you wrote:`;
+
+          const actions = document.createElement('div');
+          actions.className = 'form-feedback-actions';
+
+          const mkLink = (href, text, ext) => {
+            const a = document.createElement('a');
+            a.href = href;
+            a.className = 'inline-gold-link';
+            a.textContent = text;
+            if (ext) {
+              a.target = '_blank';
+              a.rel = 'noopener noreferrer';
+            }
+            return a;
+          };
+
+          const copyDraftBtn = document.createElement('button');
+          copyDraftBtn.type = 'button';
+          copyDraftBtn.className = 'copy-pill';
+          copyDraftBtn.textContent = 'Copy what you wrote';
+          copyDraftBtn.addEventListener('click', async () => {
+            const clip = `To: ${to}\nSubject: ${subject}\n\n${body}`;
+            try {
+              await navigator.clipboard.writeText(clip);
+            } catch (_) {
+              const tmp = document.createElement('textarea');
+              tmp.value = clip;
+              tmp.setAttribute('readonly', '');
+              tmp.style.position = 'fixed';
+              tmp.style.opacity = '0';
+              document.body.appendChild(tmp);
+              tmp.select();
+              document.execCommand('copy');
+              document.body.removeChild(tmp);
+            }
+            copyDraftBtn.textContent = 'Copied to clipboard';
+            setTimeout(() => { copyDraftBtn.textContent = 'Copy what you wrote'; }, 2800);
+          });
+
+          actions.append(
+            mkLink(mailto, 'Open email app \u2192', false),
+            mkLink(gmailUrl, 'Open in Gmail \u2197', true),
+            mkLink(outlookUrl, 'Open in Outlook Web \u2197', true),
+            copyDraftBtn
+          );
+          feedback.replaceChildren(summary, actions);
         });
       }
     })();
