@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Querying Legacy SQL as a Knowledge Graph (OBDA) Without a Migration | Leurn Ltd</title>
+  <meta name="description" content="When an enterprise team decides it needs a knowledge graph, the conversation usually stalls on the exact same worry: nobody wants to migrate a ten-year-old op" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="canonical" href="https://www.leurn.co/post/querying-legacy-sql-as-knowledge-graph-obda" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="author" content="Clément Dhollande" />
+  <meta property="og:site_name" content="Leurn Ltd" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Querying Legacy SQL as a Knowledge Graph (OBDA) Without a Migration | Leurn Ltd" />
+  <meta property="og:description" content="When an enterprise team decides it needs a knowledge graph, the conversation usually stalls on the exact same worry: nobody wants to migrate a ten-year-old op" />
+  <meta property="og:url" content="https://www.leurn.co/post/querying-legacy-sql-as-knowledge-graph-obda" />
+  <meta property="og:image" content="https://www.leurn.co/assets/og-leurn-limestone.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Querying Legacy SQL as a Knowledge Graph (OBDA) Without a Migration | Leurn Ltd" />
+  <meta name="twitter:description" content="When an enterprise team decides it needs a knowledge graph, the conversation usually stalls on the exact same worry: nobody wants to migrate a ten-year-old op" />
+  <meta name="twitter:image" content="https://www.leurn.co/assets/og-leurn-limestone.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "ProfessionalService"], "@id": "https://www.leurn.co/#organization", "name": "Leurn Ltd", "legalName": "Leurn Ltd", "alternateName": ["Leurn", "Leurn Semantic Architecture"], "url": "https://www.leurn.co", "logo": "https://www.leurn.co/assets/leurn-mark.png", "email": "clement.dhollande@leurn.co", "foundingDate": "2026-03-02", "identifier": {"@type": "PropertyValue", "propertyID": "UK Companies House", "name": "Companies House Company Number", "value": "17063690", "url": "https://find-and-update.company-information.service.gov.uk/company/17063690"}, "description": "UK-based ontology engineering and knowledge engineering consultancy founded by Clément Dhollande. Commercial delivery of BFO 2020 (ISO/IEC 21838-2) ontologies, OWL 2, RDF, SKOS, W3C SHACL, SPARQL, OBDA virtualisation, verifiable GraphRAG, and Leurn Ontology Workbench.", "address": {"@type": "PostalAddress", "addressLocality": "Kingston upon Hull", "addressRegion": "England", "addressCountry": "GB"}, "areaServed": [{"@type": "Country", "name": "United Kingdom"}, {"@type": "AdministrativeArea", "name": "Europe"}, "Worldwide"], "founder": {"@id": "https://www.leurn.co/#founder"}, "employee": [{"@id": "https://www.leurn.co/#founder"}], "knowsAbout": ["Ontology Engineering", "Knowledge Engineering", "Enterprise Knowledge Graphs", "BFO 2020", "ISO/IEC 21838-2", "OWL 2", "RDF", "SKOS", "W3C SHACL", "SPARQL", "OBDA", "GraphRAG", "Neuro-Symbolic AI", "Formal Linguistics"], "sameAs": ["https://www.linkedin.com/in/clementdhollande/", "https://github.com/cdcc-jpg", "https://www.youtube.com/@leurn_co", "https://www.clementdhollande.com", "https://clementdhollande.com/dev-blog", "https://www.ciol.org.uk/member-check/profile/59328/13066", "https://find-and-update.company-information.service.gov.uk/company/17063690"], "subjectOf": {"@type": "DigitalDocument", "name": "Leurn Ltd: UK Commercial Ontology & Knowledge Engineering Capability Statement (PDF)", "url": "https://www.leurn.co/_files/ugd/c685bf_b88601605b094f4991c927b42446a140.pdf", "encodingFormat": "application/pdf", "inLanguage": "en-GB"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Commercial Ontology & Knowledge Engineering Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Domain Ontology Design (BFO 2020 & OWL 2)", "description": "Formal domain ontologies aligned to BFO 2020 (ISO/IEC 21838-2), Common Core Ontologies, OWL 2 DL, RDF, and SKOS for regulated enterprise domains."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Enterprise Knowledge Graphs & OBDA Virtualisation", "description": "Declarative Ontology-Based Data Access (OBDA) mapping legacy relational SQL databases into live RDF/SPARQL graphs validated with W3C SHACL."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Verifiable GraphRAG & Neuro-Symbolic AI Governance", "description": "Grounding enterprise LLMs in audited knowledge graphs with automated SHACL and Natural Language Inference (NLI) claim verification."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ontology Audits & Engineering Team Workshops", "description": "Independent reviews of existing schemas, competency-question audits, and hands-on BFO 2020, OWL 2, SHACL, and SPARQL training for data and AI teams."}}]}}, {"@type": "Person", "@id": "https://www.leurn.co/#founder", "name": "Clément Dhollande", "alternateName": "Clement Dhollande", "jobTitle": "Founder, Principal Ontologist & Knowledge Engineer", "url": "https://www.leurn.co/about", "image": "https://www.leurn.co/assets/clement-headshot.jpg", "email": "clement.dhollande@leurn.co", "description": "UK-based ontologist, knowledge engineer, and Chartered Linguist (CIOL #59328). Founder of Leurn Ltd, delivering production BFO 2020 and OWL 2 ontologies, RDF/SKOS/SHACL/SPARQL pipelines, OBDA virtualisation, and verifiable GraphRAG.", "address": {"@type": "PostalAddress", "addressLocality": "Kingston upon Hull", "addressRegion": "England", "addressCountry": "GB"}, "homeLocation": {"@type": "Place", "name": "Kingston upon Hull, United Kingdom"}, "worksFor": {"@id": "https://www.leurn.co/#organization"}, "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Chartered Linguist", "identifier": "CIOL #59328", "recognizedBy": {"@type": "Organization", "name": "Chartered Institute of Linguists", "url": "https://www.ciol.org.uk"}}, "sameAs": ["https://www.linkedin.com/in/clementdhollande/", "https://github.com/cdcc-jpg", "https://www.youtube.com/@leurn_co", "https://www.clementdhollande.com", "https://clementdhollande.com/dev-blog", "https://www.ciol.org.uk/member-check/profile/59328/13066"]}, {"@type": "WebSite", "@id": "https://www.leurn.co/#website", "name": "Leurn Ltd", "url": "https://www.leurn.co/", "inLanguage": "en-GB", "publisher": {"@id": "https://www.leurn.co/#organization"}}, {"@type": "BlogPosting", "@id": "https://www.leurn.co/post/querying-legacy-sql-as-knowledge-graph-obda#article", "headline": "Querying Legacy SQL as a Knowledge Graph (OBDA) Without a Migration", "description": "When an enterprise team decides it needs a knowledge graph, the conversation usually stalls on the exact same worry: nobody wants to migrate a ten-year-old op", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en-GB", "wordCount": 1477, "keywords": "OBDA, Knowledge Graph, SPARQL 1.1, W3C SHACL, SQL, R2RML, Data Virtualisation", "url": "https://www.leurn.co/post/querying-legacy-sql-as-knowledge-graph-obda", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.leurn.co/post/querying-legacy-sql-as-knowledge-graph-obda"}, "author": {"@id": "https://www.leurn.co/#founder"}, "publisher": {"@id": "https://www.leurn.co/#organization"}, "image": "https://www.leurn.co/assets/og-leurn-limestone.png"}]}</script>
+</head>
+<body class="is-subpage">
+  <canvas id="reliefCanvas" class="relief-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <a href="/" class="corner-top-left" aria-label="Leurn home">
+    <img src="/assets/leurn-mark.png" alt="" width="20" height="20" />
+    <span>LEURN</span>
+  </a>
+
+  <header class="corner-top-right" id="cornerHeader">
+    <a href="/contact" class="ui-link corner-contact">Contact</a>
+    <button type="button" class="ui-link menu-trigger" id="menuToggle" aria-expanded="false" aria-controls="menuOverlay">
+      <span id="menuLabel">Menu</span>
+    </button>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true" inert>
+    <div class="menu-inner">
+      <nav class="menu-links" aria-label="Site navigation">
+        <a href="/" class="menu-item">Overview</a>
+        <a href="/knowledge-engineering" class="menu-item">Knowledge Engineering</a>
+        <a href="/ontology-workbench" class="menu-item">Ontology Workbench</a>
+        <a href="/about" class="menu-item">About</a>
+        <a href="/blog" class="menu-item is-current" aria-current="page">Writing</a>
+        <a href="https://viewer.leurn.co/" class="menu-item" target="_blank" rel="noopener noreferrer">Ontology Viewer &#8599;</a>
+        <a href="/contact" class="menu-item">Contact</a>
+      </nav>
+      <div class="menu-foot">
+        <span>Leurn Ltd &middot; Kingston upon Hull, UK &middot; Company No. 17063690</span>
+        <a href="/_files/ugd/c685bf_b88601605b094f4991c927b42446a140.pdf" target="_blank" rel="noopener noreferrer" class="ui-link">Capability Statement (PDF) &#8599;</a>
+      </div>
+    </div>
+  </div>
+  <main id="top" class="page-flow">
+    <article>
+      <header class="subpage-hero">
+        <div class="subpage-hero-inner">
+          <p class="eyebrow-quiet reveal-hero" style="--d: 40ms;">
+            <a href="/blog" class="ui-link">&larr; All writing</a>
+          </p>
+          <h1 class="subpage-title subpage-title-wide reveal-hero" style="--d: 100ms;">Querying Legacy SQL as a Knowledge Graph (OBDA) Without a Migration</h1>
+          <div class="article-meta-bar reveal-hero" style="--d: 160ms;">
+            <span>Clément Dhollande</span>
+            <span>&middot;</span>
+            <time datetime="2026-12-26">26 Dec 2026</time>
+            <span>&middot;</span>
+            <span>7 min read</span>
+            <span>&middot;</span>
+            <span>1,477 words</span>
+          </div>
+          <p class="item-meta reveal-hero" style="--d: 200ms;">OBDA &middot; Knowledge Graph &middot; SPARQL 1.1 &middot; W3C SHACL &middot; SQL &middot; R2RML &middot; Data Virtualisation</p>
+        </div>
+      </header>
+
+      <section class="section-band">
+        <div class="band-inner">
+          <div class="article-prose">
+<p>When an enterprise team decides it needs a knowledge graph, the conversation usually stalls on the exact same worry: nobody wants to migrate a ten-year-old operational SQL database just to try out RDF. Every upstream application writes to those tables, the team who named the columns left four years ago, and a full ETL rewrite carries months of risk before anyone sees a single useful query.</p>
+<p>Ontology-Based Data Access (OBDA) offers a much quieter starting point. Instead of moving or duplicating rows into a new database, you leave the SQL tables right where they are and put a declarative mapping layer in front of them (typically W3C R2RML or an engine like Ontop). That layer exposes the database as a virtual RDF graph that you can query with SPARQL 1.1 and validate with W3C SHACL.</p>
+<p>To see what that actually changes in practice, let us keep one small three-table legacy schema constant from start to finish.</p>
+<h2>One Legacy Schema With Two Classic Headaches</h2>
+<p>Picture an illustrative manufacturing operations database with three tables that grew apart over the years (not a client schema, just the sort of setup that turns up quietly in half the SQL estates I inspect):</p>
+<p><strong><code>erp_suppliers</code></strong></p>
+<div class="table-scroll"><table><thead><tr><th><code>supplier_id</code></th><th><code>legal_name</code></th><th><code>role_flag</code></th><th><code>site_code</code></th></tr></thead><tbody><tr><td><code>SUP-102</code></td><td>Northgate Chemical Supply</td><td><code>VEND_MFG</code></td><td><code>HULL</code></td></tr><tr><td><code>SUP-204</code></td><td>Kestrel Synthesis Ltd</td><td><code>VEND_MFG</code></td><td><code>LEEDS</code></td></tr></tbody></table></div>
+<p><strong><code>prod_batches</code></strong></p>
+<div class="table-scroll"><table><thead><tr><th><code>batch_id</code></th><th><code>supplier_id</code></th><th><code>reactor_code</code></th><th><code>produced_dt</code></th><th><code>drum_count</code></th><th><code>status</code></th></tr></thead><tbody><tr><td><code>B-2041</code></td><td><code>SUP-204</code></td><td><code>RX-03</code></td><td><code>2026-11-10</code></td><td><code>12</code></td><td><code>RELEASED</code></td></tr><tr><td><code>B-2042</code></td><td><code>SUP-102</code></td><td><code>NULL</code></td><td><code>2026-11-12</code></td><td><code>8</code></td><td><code>RELEASED</code></td></tr></tbody></table></div>
+<p><strong><code>lab_qc_records</code></strong></p>
+<div class="table-scroll"><table><thead><tr><th><code>record_id</code></th><th><code>ref_batch_id</code></th><th><code>test_type</code></th><th><code>result_status</code></th><th><code>run_date</code></th></tr></thead><tbody><tr><td><code>QC-701</code></td><td><code>B-2041</code></td><td><code>TRAY_RUN</code></td><td><code>PASS</code></td><td><code>2026-11-11</code></td></tr><tr><td><code>QC-702</code></td><td><code>B-2041</code></td><td><code>RELEASE_ASSAY</code></td><td><code>FAIL</code></td><td><code>2026-11-11</code></td></tr><tr><td><code>QC-703</code></td><td><code>B-2042</code></td><td><code>MANIFEST_CHECK</code></td><td><code>PASS</code></td><td><code>2026-11-12</code></td></tr></tbody></table></div>
+<p>Look closely at what those seven rows hide. <code>erp_suppliers.role_flag</code> marks both a real synthesis plant (<code>Kestrel Synthesis Ltd</code>) and an invoicing broker (<code>Northgate Chemical Supply</code>) as <code>VEND_MFG</code>. <code>prod_batches</code> stores a drop-shipped entry (<code>B-2042</code>) with <code>reactor_code = NULL</code> right alongside real reactor output (<code>B-2041</code>). Worst of all, <code>lab_qc_records.ref_batch_id</code> is overloaded: it links a 24-vial instrument tray run (<code>QC-701</code>, <code>TRAY_RUN</code>), a physical lot-release failure (<code>QC-702</code>, <code>RELEASE_ASSAY</code>), and a paperwork check (<code>QC-703</code>, <code>MANIFEST_CHECK</code>) under the same foreign-key column.</p>
+<p>Now hold one operational question steady across both approaches:</p>
+<blockquote><p><strong>Question:</strong> Which released batches have a passing physical release assay tied to an actual chemical manufacturer?</p></blockquote>
+<h2>Side A: The Ad-Hoc SQL Join</h2>
+<p>Most reporting pipelines handle this by joining the three tables directly on their IDs and filtering the legacy status flags:</p>
+<pre data-lang="sql"><code>SELECT DISTINCT
+    b.batch_id,
+    s.legal_name,
+    b.status AS batch_status,
+    q.record_id,
+    q.result_status
+FROM prod_batches b
+JOIN erp_suppliers s ON s.supplier_id = b.supplier_id
+JOIN lab_qc_records q ON q.ref_batch_id = b.batch_id
+WHERE b.status = &#x27;RELEASED&#x27;
+  AND s.role_flag = &#x27;VEND_MFG&#x27;
+  AND q.result_status = &#x27;PASS&#x27;;</code></pre>
+<p><strong>Output:</strong></p>
+<div class="table-scroll"><table><thead><tr><th><code>batch_id</code></th><th><code>legal_name</code></th><th><code>batch_status</code></th><th><code>record_id</code></th><th><code>result_status</code></th></tr></thead><tbody><tr><td><code>B-2041</code></td><td>Kestrel Synthesis Ltd</td><td><code>RELEASED</code></td><td><code>QC-701</code></td><td><code>PASS</code></td></tr><tr><td><code>B-2042</code></td><td>Northgate Chemical Supply</td><td><code>RELEASED</code></td><td><code>QC-703</code></td><td><code>PASS</code></td></tr></tbody></table></div>
+<p>Both batches sail straight through. <code>B-2041</code> looks green because the join matches <code>QC-701</code> (an analytical tray run), completely hiding <code>QC-702</code> (the failed release assay sitting one row below it). <code>B-2042</code> looks green because <code>Northgate Chemical Supply</code> carries the legacy <code>VEND_MFG</code> flag and passed a paperwork check (<code>QC-703</code>), even though no reactor synthesis is recorded.</p>
+<p>Of course, a sharp SQL engineer can patch that single query with extra <code>WHERE</code> clauses (<code>AND b.reactor_code IS NOT NULL AND q.test_type = 'RELEASE_ASSAY' AND NOT EXISTS (...)</code>). The catch is that in real organisations, those patches live copied inside twenty dashboards, three Python scripts, and one analyst's notebook. The moment a new engineer writes a fresh join on <code>ref_batch_id = batch_id</code>, the same silent bugs come straight back.</p>
+<h2>Side B: Declarative OBDA Mapping + SPARQL 1.1 + W3C SHACL</h2>
+<p>With OBDA, the three SQL tables stay completely untouched (zero schema edits, zero data migration). Instead, you define those business distinctions once in a versioned mapping file using W3C R2RML. Notice how the mapping uses separate IRI namespaces (<code>/batch/...</code>, <code>/tray/...</code>, <code>/assay/...</code>, <code>/manifest-check/...</code>) so overloaded column values can never collide in the virtual graph:</p>
+<pre data-lang="turtle"><code>@prefix rr: &lt;http://www.w3.org/ns/r2rml#&gt; .
+@prefix :   &lt;http://example.org/ops#&gt; .
+
+&lt;#BatchMapping&gt;
+  rr:logicalTable [
+    rr:sqlQuery &quot;&quot;&quot;
+      SELECT batch_id, supplier_id, reactor_code, status
+      FROM prod_batches WHERE reactor_code IS NOT NULL
+    &quot;&quot;&quot;
+  ] ;
+  rr:subjectMap [
+    rr:template &quot;http://example.org/ops/batch/{batch_id}&quot; ;
+    rr:class :ProductionBatch
+  ] ;
+  rr:predicateObjectMap [
+    rr:predicate :producedAt ;
+    rr:objectMap [ rr:template &quot;http://example.org/ops/supplier/{supplier_id}&quot; ]
+  ] ;
+  rr:predicateObjectMap [
+    rr:predicate :erpStatus ;
+    rr:objectMap [ rr:column &quot;status&quot; ]
+  ] .
+
+&lt;#ReleaseAssayMapping&gt;
+  rr:logicalTable [
+    rr:sqlQuery &quot;&quot;&quot;
+      SELECT record_id, ref_batch_id, result_status
+      FROM lab_qc_records WHERE test_type = &#x27;RELEASE_ASSAY&#x27;
+    &quot;&quot;&quot;
+  ] ;
+  rr:subjectMap [
+    rr:template &quot;http://example.org/ops/assay/{record_id}&quot; ;
+    rr:class :ReleaseAssay
+  ] ;
+  rr:predicateObjectMap [
+    rr:predicate :testsBatch ;
+    rr:objectMap [ rr:template &quot;http://example.org/ops/batch/{ref_batch_id}&quot; ]
+  ] ;
+  rr:predicateObjectMap [
+    rr:predicate :assayOutcome ;
+    rr:objectMap [ rr:column &quot;result_status&quot; ]
+  ] .</code></pre>
+<p>Parallel R2RML blocks map <code>TRAY_RUN</code> rows into <code>:AssayRunTray</code> (<code>/tray/{record_id}</code>), <code>MANIFEST_CHECK</code> rows into <code>:ManifestVerification</code> (<code>/manifest-check/{record_id}</code>), and <code>prod_batches</code> rows where <code>reactor_code IS NULL</code> into <code>:CommercialOrderEntry</code> (<code>/order/{batch_id}</code>), linking them via <code>:recordedSupplier</code> rather than <code>:producedAt</code> so a broker is never described as synthesising drums. None of those rows get rewritten in SQL; they just stop impersonating physical batches and release assays.</p>
+<p>Now the SPARQL 1.1 query asking the exact same business question does not need to remember every legacy quirk:</p>
+<pre data-lang="sparql"><code>PREFIX : &lt;http://example.org/ops#&gt;
+
+SELECT ?batch ?manufacturer ?assay
+WHERE {
+  ?batch a :ProductionBatch ;
+         :erpStatus &quot;RELEASED&quot; ;
+         :producedAt ?manufacturer ;
+         ^:testsBatch ?assay .
+  ?assay a :ReleaseAssay ;
+         :assayOutcome &quot;PASS&quot; .
+}</code></pre>
+<p>At query time, the OBDA engine rewrites that SPARQL query into SQL and runs it directly against the live tables.</p>
+<p><strong>Output of the release query:</strong> empty set (zero false-positive releases).</p>
+<p>More usefully, pairing that virtual view with a small W3C SHACL conflict shape (or a companion SPARQL audit query) immediately names <em>why</em> each released row failed governance:</p>
+<pre data-lang="sparql"><code>PREFIX : &lt;http://example.org/ops#&gt;
+
+SELECT ?batch ?issue ?evidence
+WHERE {
+  {
+    ?batch a :ProductionBatch ;
+           :erpStatus &quot;RELEASED&quot; .
+    ?evidence a :ReleaseAssay ;
+              :testsBatch ?batch ;
+              :assayOutcome &quot;FAIL&quot; .
+    BIND(&quot;Released in ERP despite failed ReleaseAssay&quot; AS ?issue)
+  }
+  UNION
+  {
+    ?batch a :CommercialOrderEntry ;
+           :erpStatus &quot;RELEASED&quot; ;
+           :recordedSupplier ?evidence .
+    BIND(&quot;Released without reactor synthesis provenance&quot; AS ?issue)
+  }
+}</code></pre>
+<p><strong>Output of the audit query:</strong></p>
+<div class="table-scroll"><table><thead><tr><th><code>?batch</code></th><th><code>?issue</code></th><th><code>?evidence</code></th></tr></thead><tbody><tr><td><code>batch/B-2041</code></td><td>Released in ERP despite failed ReleaseAssay</td><td><code>assay/QC-702</code></td></tr><tr><td><code>order/B-2042</code></td><td>Released without reactor synthesis provenance</td><td><code>supplier/SUP-102</code></td></tr></tbody></table></div>
+<p>Every downstream report, analyst, or AI tool querying the virtual endpoint now hits one consistent definition of <code>:ProductionBatch</code> and <code>:ReleaseAssay</code>, while the legacy ERP and LIMS keep running untouched. Notice also that no one had to pretend the dirty legacy IDs didn't exist; the mapping simply translated <em>faux amis</em> into separate graph entities where SHACL and SPARQL could inspect them cleanly.</p>
+<h2>What That Looks Like in Production</h2>
+<p>In an anonymised enterprise operations engagement under NDA, this pattern virtualised operational SQL tables into <strong>8,000+ live RDF triples</strong>, checked automatically with W3C SHACL and SPARQL. Surfacing conflicts directly cut roughly <strong>40 hours a week</strong> of manual review, with <strong>zero database migration</strong> and no downtime on the source tables.</p>
+<h2>Honest Trade-Offs (and When to Materialise Instead)</h2>
+<p>OBDA is easy to oversell if you skip its operational limits. Three trade-offs are worth flagging upfront:</p>
+<ul><li><strong>SQL query-rewriting overhead:</strong> Broad SPARQL queries over deeply mapped ontologies can still rewrite into heavy <code>UNION</code> and multi-join SQL plans. Inspect the generated SQL and point OBDA at a read replica for wide audits.</li><li><strong>Schema drift and enum sprawl:</strong> If an upstream system adds <code>'REWORK_PASS'</code> or renames <code>reactor_code</code>, an R2RML filter like <code>WHERE test_type = 'RELEASE_ASSAY'</code> can silently miss rows. Version mappings like application code and test live enum values in CI.</li><li><strong>Traversal and reasoning limits:</strong> Virtualisation stays bounded by SQL. Sub-second 6-hop traversals, heavy OWL 2 DL reasoning, or vector-indexed GraphRAG over PDFs get clumsy fast over live relational joins.</li></ul>
+<p>Many teams therefore run a hybrid pattern: use OBDA as a read-only semantic lens for live conflict auditing first, then materialise <em>only the validated subgraph</em> into an RDF store or Neo4j once the mappings earn their keep and you genuinely need fast traversal, snapshots, or GraphRAG.</p>
+<hr />
+<p><em>Written by <strong>Clément Dhollande</strong> (Clement Dhollande), Founder, Principal Ontologist &amp; Knowledge Engineer at <strong>Leurn Ltd</strong> (UK) and Chartered Linguist (CIOL <code>#59328</code>). If you are evaluating OBDA virtualisation over legacy SQL, W3C SHACL validation, or enterprise knowledge graphs without a disruptive ETL rebuild, get in touch at <a href="mailto:clement.dhollande@leurn.co">clement.dhollande@leurn.co</a> or visit <a href="/knowledge-engineering">https://www.leurn.co/knowledge-engineering</a>.</em></p>
+          </div>
+
+          <nav class="post-nav" aria-label="Adjacent articles">
+            <a href="/post/hiring-an-ontologist-or-knowledge-engineer-uk" class="post-nav-link"><span class="post-nav-dir">&larr; Newer</span><span class="post-nav-title">Hiring an Ontologist or Knowledge Engineer in the UK: Taxonomy, OWL 2, or GraphRAG?</span></a>
+            <a href="/post/auditing-ai-claims-shacl-owl-disjointness" class="post-nav-link is-next"><span class="post-nav-dir">Earlier &rarr;</span><span class="post-nav-title">Auditing AI Claims Before Master Storage: W3C SHACL and OWL Disjointness</span></a>
+          </nav>
+          <div class="quiet-links-row">
+            <a href="/contact" class="underline-link" data-hover="true">Working on a similar problem? Start a conversation &rarr;</a>
+            <a href="/blog" class="underline-link" data-hover="true">&larr; All technical writing</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <footer class="section-band gallery-footer" id="contact-footer">
+      <div class="band-inner reveal-scroll">
+        <p class="eyebrow-quiet"><span class="idx-gold">05</span> Start a conversation</p>
+        <a href="mailto:clement.dhollande@leurn.co" class="footer-email" data-hover="true">clement.dhollande@leurn.co</a>
+        <p class="footer-scope">
+          Commission a schema audit, a domain ontology build, an OBDA or GraphRAG prototype, or a practical team workshop. Send a brief note on what you are trying to untangle, or share our
+          <a href="/_files/ugd/c685bf_b88601605b094f4991c927b42446a140.pdf" target="_blank" rel="noopener noreferrer" class="inline-gold-link">2-page Capability Statement (PDF) &#8599;</a>
+          internally.
+        </p>
+        <p class="footer-note">
+          Founded by Clément Dhollande, Principal Ontologist, Knowledge Engineer, and Chartered Linguist (CIOL #59328). Based in Kingston upon Hull, serving engineering, R&amp;D, and AI teams across London, the United Kingdom, Europe, and internationally.
+        </p>
+
+        <div class="footer-bottom">
+          <div class="footer-col">
+            <span>&copy; 2026 Leurn Ltd</span>
+            <a href="https://find-and-update.company-information.service.gov.uk/company/17063690" target="_blank" rel="noopener noreferrer" class="ui-link">Registered in England &amp; Wales (Company No. 17063690)</a>
+          </div>
+          <div class="footer-col footer-links-inline">
+            <a href="/about" class="ui-link">About</a>
+            <a href="/blog" class="ui-link">Writing</a>
+            <a href="https://github.com/cdcc-jpg" target="_blank" rel="noopener noreferrer" class="ui-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/clementdhollande/" target="_blank" rel="noopener noreferrer" class="ui-link">LinkedIn</a>
+            <a href="https://www.ciol.org.uk/member-check/profile/59328/13066" target="_blank" rel="noopener noreferrer" class="ui-link">CIOL #59328</a>
+            <a href="/privacy-policy" class="ui-link">Privacy</a>
+            <a href="/terms-and-conditions" class="ui-link">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="/assets/relief.js" defer></script>
+</body>
+</html>

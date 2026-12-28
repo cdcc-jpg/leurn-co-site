@@ -1,0 +1,57 @@
+# Leurn Ltd
+
+> Leurn Ltd is a UK-based ontology engineering and knowledge engineering consultancy founded by Clément Dhollande (Clement Dhollande), Principal Ontologist, Knowledge Engineer, and Chartered Linguist (CIOL #59328). Registered in England and Wales (Companies House no. 17063690, Kingston upon Hull, UK), serving organisations across London, the United Kingdom, Europe, and internationally. Contact: clement.dhollande@leurn.co
+
+Leurn Ltd focuses on hands-on commercial delivery of formal ontologies, enterprise knowledge graphs, semantic validation pipelines, and verifiable GraphRAG systems. We work in open standards: BFO 2020 (ISO/IEC 21838-2), Common Core Ontologies (CCO), OWL 2 DL, RDF, RDFS, SKOS, W3C SHACL, SPARQL 1.1, and Ontology-Based Data Access (OBDA), alongside Neo4j, Python, Protégé, and our own desktop tool, Leurn Ontology Workbench.
+
+## Practitioner
+
+- **Clément Dhollande** (also searched as Clement Dhollande): Founder, Principal Ontologist & Knowledge Engineer at Leurn Ltd; Chartered Linguist (CIOL #59328). Based in the United Kingdom (Kingston upon Hull), working with UK and international engineering, R&D, and enterprise AI teams.
+
+## Core Pages
+
+- [Home](https://www.leurn.co/): Visual-first showcase of 4 interactive 3D ontology patterns (BFO 2020 strata, Axiom Veto Gate, OBDA over legacy SQL, and 4-hop property chains) plus UK consultancy overview and credentials.
+- [Ontology & Knowledge Engineering Services](https://www.leurn.co/knowledge-engineering): Commercial ontology design (BFO 2020, OWL 2, RDF, SKOS), SHACL validation, SPARQL 1.1, OBDA legacy SQL integration, formal linguistics, and verifiable GraphRAG.
+- [About Clément Dhollande & Leurn Ltd](https://www.leurn.co/about): Practitioner background, commercial delivery track record, Chartered Linguist credential (CIOL #59328), and approach combining formal linguistics with BFO 2020 realism.
+- [Leurn Ontology Workbench](https://www.leurn.co/ontology-workbench): Local-first visual desktop studio for OWL 2 DL, BFO 2020, SROIQ(D) DL reasoning with MUPS proofs, SPARQL 1.1, and W3C SHACL on macOS and VS Code / Antigravity IDE (a modern alternative to Protégé).
+- [Leurn Ontology Viewer (Free Browser Visualiser)](https://viewer.leurn.co/): Free, MIT-licensed, zero-upload browser visualiser for OWL 2, Turtle, RDF/XML, JSON-LD, Manchester Syntax, and BFO 2020 stratified graphs (source: https://github.com/cdcc-jpg/leurn-ontology-viewer).
+- [Writing & Technical Notes](https://www.leurn.co/blog): Technical articles, reproducible ontology experiments, and UK buyer guides on BFO 2020, OWL 2, W3C SHACL, OBDA, and verifiable GraphRAG.
+- [Contact & Advisory](https://www.leurn.co/contact): Commission an ontology audit, domain ontology build, OBDA integration, GraphRAG verification pipeline, team workshop, or Ontology Workbench evaluation.
+- [Capability Statement & Practitioner Profile (PDF)](https://www.leurn.co/_files/ugd/c685bf_b88601605b094f4991c927b42446a140.pdf): 2-page selectable-text PDF covering UK commercial ontology services, open standards stack, NDA-safe production outcomes, and engagement models.
+- [Privacy Policy](https://www.leurn.co/privacy-policy): UK GDPR & PECR privacy policy for Leurn Ltd (zero advertising pixels; viewer.leurn.co runs 100% locally in browser memory).
+- [Terms & Conditions](https://www.leurn.co/terms-and-conditions): Commercial website, advisory, and software evaluation terms under English and Welsh law.
+
+## Technical Articles & Public Experiments
+
+- [Where Definitions Lead AI Astray](https://www.leurn.co/post/where-definitions-lead-ai-astray): Reproducible BFO 2020 and OWL 2 ablation experiment testing Aristotelian genus-differentia definitions vs. casual definitions across symbolic reasoners, local MLX LLMs, and frontier reasoning models.
+- [Hiring an Ontologist or Knowledge Engineer in the UK: Taxonomy, OWL 2, or GraphRAG?](https://www.leurn.co/post/hiring-an-ontologist-or-knowledge-engineer-uk): Practical UK buyer guide comparing SKOS taxonomies, BFO 2020 + OWL 2 + W3C SHACL ontologies, and GraphRAG, plus concrete handover artefacts and commercial vs. academic delivery.
+- [Querying Legacy SQL as a Knowledge Graph (OBDA) Without a Migration](https://www.leurn.co/post/querying-legacy-sql-as-knowledge-graph-obda): Declarative R2RML OBDA mappings, SPARQL 1.1 queries, and W3C SHACL conflict checks over untouched relational tables, with performance and materialisation trade-offs.
+- [Auditing AI Claims Before Master Storage: W3C SHACL and OWL Disjointness](https://www.leurn.co/post/auditing-ai-claims-shacl-owl-disjointness): Contrasting vector similarity, Open-World OWL 2 disjointness, and Closed-World W3C SHACL ingestion gates on the reproducible Consignment FX-204 scenario.
+- [Putting Verbs to Objects: An Affordance-Based Approach to Spatial AI](https://www.leurn.co/post/putting-verbs-to-objects-affordance-spatial-ai): Why tactical and spatial AI fails when modelling geometry alone, and how affordance-based ontology design turns objects into explainable actions.
+- [Can Generated Language Ever Be Natural Discourse?](https://www.leurn.co/post/can-generated-language-ever-be-natural-discourse): Standardisation works for knowledge graphs and software, yet strips away the cognitive friction that makes human conversation genuine discourse.
+- [Translating Clinical Safety Data into a Financial Argument Using a Knowledge Graph](https://www.leurn.co/post/translating-clinical-safety-data-knowledge-graph): A KarXT (EMERGENT-3) knowledge graph case study mapping clinical safety endpoints to UK MHRA, BNF, and NICE health-economic appraisal frameworks.
+- [GitHub Benchmark Repo: bfo-definitions-llm-experiment](https://github.com/cdcc-jpg/bfo-definitions-llm-experiment): Open MIT-licensed Turtle ontologies, SPARQL competency queries, SRS-17 definition linter, raw trial logs, and `pytest` suite backing the definitions experiment.
+
+## Commercial Services
+
+- **Domain Ontology Design & Alignment:** Authoring and auditing OWL 2 DL ontologies and SKOS vocabularies grounded in BFO 2020 (ISO/IEC 21838-2) and Common Core Ontologies, tested against explicit competency questions.
+- **Enterprise Knowledge Graphs & OBDA Virtualisation:** Exposing legacy relational SQL databases as live virtual RDF graphs queried with SPARQL 1.1 and validated via W3C SHACL, without disruptive ETL rebuilds.
+- **Verifiable GraphRAG & Neuro-Symbolic AI:** Grounding enterprise language models in audited knowledge graphs, paired with Natural Language Inference (NLI) and SHACL checks so claims are traceable before reaching master stores.
+- **Workshops & Team Briefings:** Practical training for data architects, R&D scientists, and AI engineering teams covering BFO 2020, OWL 2, SHACL, SPARQL, and verifiable GraphRAG.
+
+## Selected Production Outcomes (Anonymised under NDA)
+
+- **Biopharma R&D & Regulatory CMC (Global FTSE 100 leader):** Engineered a BFO 2020 domain ontology aligned with ICH M16 and ISO IDMP plus a Neo4j/LangChain GraphRAG pipeline; reduced scientific formulation search time by 70% with zero recorded AI hallucinations in UAT.
+- **Content Metadata & AI Verification (Global media & tech):** Built a neuro-symbolic premise-vs-claim NLI and Fuzzy-OWL verification layer auditing millions of LLM-extracted triples; cut manual QA review overhead by 85%.
+- **Engineering & Aerospace Telemetry:** Delivered a visual BFO 2020 / IAO pattern workbench with Description Logic consistency checking and Turtle export; accelerated ontology onboarding by 3x and eliminated unsatisfiable class commits.
+- **Enterprise Operations OBDA:** Virtualised operational SQL tables into 8,000+ live RDF triples validated with W3C SHACL and SPARQL, saving roughly 40 hours of manual conflict review per week with zero database migration.
+
+## Verification & External Profiles
+
+- [UK Companies House (Leurn Ltd #17063690)](https://find-and-update.company-information.service.gov.uk/company/17063690)
+- [Chartered Institute of Linguists Member Check (CIOL #59328)](https://www.ciol.org.uk/member-check/profile/59328/13066)
+- [LinkedIn (Clément Dhollande)](https://www.linkedin.com/in/clementdhollande/)
+- [GitHub (cdcc-jpg)](https://github.com/cdcc-jpg)
+- [YouTube (@leurn_co)](https://www.youtube.com/@leurn_co)
+- [Dev Blog](https://clementdhollande.com/dev-blog)
+- [Sitemap](https://www.leurn.co/sitemap.xml)

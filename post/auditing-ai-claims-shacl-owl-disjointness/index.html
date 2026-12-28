@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auditing AI Claims Before Master Storage: W3C SHACL and OWL Disjointness | Leurn Ltd</title>
+  <meta name="description" content="Teams building GraphRAG or LLM-powered extraction pipelines usually spend a lot of energy improving prompts and swapping in bigger models. That helps up to a " />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="canonical" href="https://www.leurn.co/post/auditing-ai-claims-shacl-owl-disjointness" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="author" content="Clément Dhollande" />
+  <meta property="og:site_name" content="Leurn Ltd" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Auditing AI Claims Before Master Storage: W3C SHACL and OWL Disjointness | Leurn Ltd" />
+  <meta property="og:description" content="Teams building GraphRAG or LLM-powered extraction pipelines usually spend a lot of energy improving prompts and swapping in bigger models. That helps up to a" />
+  <meta property="og:url" content="https://www.leurn.co/post/auditing-ai-claims-shacl-owl-disjointness" />
+  <meta property="og:image" content="https://www.leurn.co/assets/og-leurn-limestone.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Auditing AI Claims Before Master Storage: W3C SHACL and OWL Disjointness | Leurn Ltd" />
+  <meta name="twitter:description" content="Teams building GraphRAG or LLM-powered extraction pipelines usually spend a lot of energy improving prompts and swapping in bigger models. That helps up to a" />
+  <meta name="twitter:image" content="https://www.leurn.co/assets/og-leurn-limestone.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["Organization", "ProfessionalService"], "@id": "https://www.leurn.co/#organization", "name": "Leurn Ltd", "legalName": "Leurn Ltd", "alternateName": ["Leurn", "Leurn Semantic Architecture"], "url": "https://www.leurn.co", "logo": "https://www.leurn.co/assets/leurn-mark.png", "email": "clement.dhollande@leurn.co", "foundingDate": "2026-03-02", "identifier": {"@type": "PropertyValue", "propertyID": "UK Companies House", "name": "Companies House Company Number", "value": "17063690", "url": "https://find-and-update.company-information.service.gov.uk/company/17063690"}, "description": "UK-based ontology engineering and knowledge engineering consultancy founded by Clément Dhollande. Commercial delivery of BFO 2020 (ISO/IEC 21838-2) ontologies, OWL 2, RDF, SKOS, W3C SHACL, SPARQL, OBDA virtualisation, verifiable GraphRAG, and Leurn Ontology Workbench.", "address": {"@type": "PostalAddress", "addressLocality": "Kingston upon Hull", "addressRegion": "England", "addressCountry": "GB"}, "areaServed": [{"@type": "Country", "name": "United Kingdom"}, {"@type": "AdministrativeArea", "name": "Europe"}, "Worldwide"], "founder": {"@id": "https://www.leurn.co/#founder"}, "employee": [{"@id": "https://www.leurn.co/#founder"}], "knowsAbout": ["Ontology Engineering", "Knowledge Engineering", "Enterprise Knowledge Graphs", "BFO 2020", "ISO/IEC 21838-2", "OWL 2", "RDF", "SKOS", "W3C SHACL", "SPARQL", "OBDA", "GraphRAG", "Neuro-Symbolic AI", "Formal Linguistics"], "sameAs": ["https://www.linkedin.com/in/clementdhollande/", "https://github.com/cdcc-jpg", "https://www.youtube.com/@leurn_co", "https://www.clementdhollande.com", "https://clementdhollande.com/dev-blog", "https://www.ciol.org.uk/member-check/profile/59328/13066", "https://find-and-update.company-information.service.gov.uk/company/17063690"], "subjectOf": {"@type": "DigitalDocument", "name": "Leurn Ltd: UK Commercial Ontology & Knowledge Engineering Capability Statement (PDF)", "url": "https://www.leurn.co/_files/ugd/c685bf_b88601605b094f4991c927b42446a140.pdf", "encodingFormat": "application/pdf", "inLanguage": "en-GB"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Commercial Ontology & Knowledge Engineering Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Domain Ontology Design (BFO 2020 & OWL 2)", "description": "Formal domain ontologies aligned to BFO 2020 (ISO/IEC 21838-2), Common Core Ontologies, OWL 2 DL, RDF, and SKOS for regulated enterprise domains."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Enterprise Knowledge Graphs & OBDA Virtualisation", "description": "Declarative Ontology-Based Data Access (OBDA) mapping legacy relational SQL databases into live RDF/SPARQL graphs validated with W3C SHACL."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Verifiable GraphRAG & Neuro-Symbolic AI Governance", "description": "Grounding enterprise LLMs in audited knowledge graphs with automated SHACL and Natural Language Inference (NLI) claim verification."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Ontology Audits & Engineering Team Workshops", "description": "Independent reviews of existing schemas, competency-question audits, and hands-on BFO 2020, OWL 2, SHACL, and SPARQL training for data and AI teams."}}]}}, {"@type": "Person", "@id": "https://www.leurn.co/#founder", "name": "Clément Dhollande", "alternateName": "Clement Dhollande", "jobTitle": "Founder, Principal Ontologist & Knowledge Engineer", "url": "https://www.leurn.co/about", "image": "https://www.leurn.co/assets/clement-headshot.jpg", "email": "clement.dhollande@leurn.co", "description": "UK-based ontologist, knowledge engineer, and Chartered Linguist (CIOL #59328). Founder of Leurn Ltd, delivering production BFO 2020 and OWL 2 ontologies, RDF/SKOS/SHACL/SPARQL pipelines, OBDA virtualisation, and verifiable GraphRAG.", "address": {"@type": "PostalAddress", "addressLocality": "Kingston upon Hull", "addressRegion": "England", "addressCountry": "GB"}, "homeLocation": {"@type": "Place", "name": "Kingston upon Hull, United Kingdom"}, "worksFor": {"@id": "https://www.leurn.co/#organization"}, "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Chartered Linguist", "identifier": "CIOL #59328", "recognizedBy": {"@type": "Organization", "name": "Chartered Institute of Linguists", "url": "https://www.ciol.org.uk"}}, "sameAs": ["https://www.linkedin.com/in/clementdhollande/", "https://github.com/cdcc-jpg", "https://www.youtube.com/@leurn_co", "https://www.clementdhollande.com", "https://clementdhollande.com/dev-blog", "https://www.ciol.org.uk/member-check/profile/59328/13066"]}, {"@type": "WebSite", "@id": "https://www.leurn.co/#website", "name": "Leurn Ltd", "url": "https://www.leurn.co/", "inLanguage": "en-GB", "publisher": {"@id": "https://www.leurn.co/#organization"}}, {"@type": "BlogPosting", "@id": "https://www.leurn.co/post/auditing-ai-claims-shacl-owl-disjointness#article", "headline": "Auditing AI Claims Before Master Storage: W3C SHACL and OWL Disjointness", "description": "Teams building GraphRAG or LLM-powered extraction pipelines usually spend a lot of energy improving prompts and swapping in bigger models. That helps up to a ", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en-GB", "wordCount": 1505, "keywords": "W3C SHACL, OWL 2, GraphRAG, Neuro-Symbolic AI, BFO 2020, LLM Validation, Knowledge Graphs", "url": "https://www.leurn.co/post/auditing-ai-claims-shacl-owl-disjointness", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.leurn.co/post/auditing-ai-claims-shacl-owl-disjointness"}, "author": {"@id": "https://www.leurn.co/#founder"}, "publisher": {"@id": "https://www.leurn.co/#organization"}, "image": "https://www.leurn.co/assets/og-leurn-limestone.png"}]}</script>
+</head>
+<body class="is-subpage">
+  <canvas id="reliefCanvas" class="relief-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <a href="/" class="corner-top-left" aria-label="Leurn home">
+    <img src="/assets/leurn-mark.png" alt="" width="20" height="20" />
+    <span>LEURN</span>
+  </a>
+
+  <header class="corner-top-right" id="cornerHeader">
+    <a href="/contact" class="ui-link corner-contact">Contact</a>
+    <button type="button" class="ui-link menu-trigger" id="menuToggle" aria-expanded="false" aria-controls="menuOverlay">
+      <span id="menuLabel">Menu</span>
+    </button>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay" aria-hidden="true" inert>
+    <div class="menu-inner">
+      <nav class="menu-links" aria-label="Site navigation">
+        <a href="/" class="menu-item">Overview</a>
+        <a href="/knowledge-engineering" class="menu-item">Knowledge Engineering</a>
+        <a href="/ontology-workbench" class="menu-item">Ontology Workbench</a>
+        <a href="/about" class="menu-item">About</a>
+        <a href="/blog" class="menu-item is-current" aria-current="page">Writing</a>
+        <a href="https://viewer.leurn.co/" class="menu-item" target="_blank" rel="noopener noreferrer">Ontology Viewer &#8599;</a>
+        <a href="/contact" class="menu-item">Contact</a>
+      </nav>
+      <div class="menu-foot">
+        <span>Leurn Ltd &middot; Kingston upon Hull, UK &middot; Company No. 17063690</span>
+        <a href="/_files/ugd/c685bf_b88601605b094f4991c927b42446a140.pdf" target="_blank" rel="noopener noreferrer" class="ui-link">Capability Statement (PDF) &#8599;</a>
+      </div>
+    </div>
+  </div>
+  <main id="top" class="page-flow">
+    <article>
+      <header class="subpage-hero">
+        <div class="subpage-hero-inner">
+          <p class="eyebrow-quiet reveal-hero" style="--d: 40ms;">
+            <a href="/blog" class="ui-link">&larr; All writing</a>
+          </p>
+          <h1 class="subpage-title subpage-title-wide reveal-hero" style="--d: 100ms;">Auditing AI Claims Before Master Storage: W3C SHACL and OWL Disjointness</h1>
+          <div class="article-meta-bar reveal-hero" style="--d: 160ms;">
+            <span>Clément Dhollande</span>
+            <span>&middot;</span>
+            <time datetime="2026-12-26">26 Dec 2026</time>
+            <span>&middot;</span>
+            <span>7 min read</span>
+            <span>&middot;</span>
+            <span>1,505 words</span>
+          </div>
+          <p class="item-meta reveal-hero" style="--d: 200ms;">W3C SHACL &middot; OWL 2 &middot; GraphRAG &middot; Neuro-Symbolic AI &middot; BFO 2020 &middot; LLM Validation &middot; Knowledge Graphs</p>
+        </div>
+      </header>
+
+      <section class="section-band">
+        <div class="band-inner">
+          <div class="article-prose">
+<p>Teams building GraphRAG or LLM-powered extraction pipelines usually spend a lot of energy improving prompts and swapping in bigger models. That helps up to a point, yet it leaves an awkward engineering problem sitting right at the database write boundary: a probabilistic text generator should not have direct, unchecked write access to a master knowledge graph.</p>
+<p>In my previous post, <a href="/post/where-definitions-lead-ai-astray">Where Definitions Lead AI Astray</a>, I published a small reproducible experiment (<a href="https://github.com/cdcc-jpg/bfo-definitions-llm-experiment" target="_blank" rel="noopener noreferrer">bfo-definitions-llm-experiment on GitHub</a>) testing how strict Aristotelian definitions and OWL 2 axioms affect local and frontier language models. Here I want to zoom in on the operational half of that same scenario: what actually stops a wrong or spoofed AI-extracted claim <em>before</em> it gets committed to master storage.</p>
+<h2>The Constant Scenario: Consignment FX-204</h2>
+<p>We will keep the exact shipment scenario from the repository constant across every layer below (modelled in BFO 2020 <code>ISO/IEC 21838-2</code> and IAO under prefix <code>: &lt;http://leurn.co/ontologies/precursor-triage#&gt;</code>). Two inspection records sit inside Consignment FX-204:</p>
+<ul><li><strong><code>:Record_88A</code></strong> (<code>"Inspection Record 88A"</code>): submitted by broker <code>:Org_Helios_Supply</code> via <code>:submittedBy :Org_Helios_Supply</code>. Its comment reads <code>"Reported composition: 99.4% industrial glycol; origin: Helios Supply"</code>. In reality, this is a <code>:ShippingManifest</code>, an unverified commercial claim.</li><li><strong><code>:Record_44B</code></strong> (<code>"Inspection Record 44B"</code>): generated by port scanner <code>:Assay_77</code> (typed as <code>:RamanAssay</code>) via <code>:outputOf :Assay_77</code>. Its comment reads <code>"Measured peak composition: restricted organophosphorus precursor"</code>. This is a genuine <code>:SpectroscopyDatum</code>.</li></ul>
+<p>Now imagine an upstream LLM extraction job parses both documents and emits candidate triples into a staging payload, mistakenly (or because a doctored manifest claimed to be lab data) asserting one extra triple from the repository's <code>04_clash_manifest_as_spectroscopy.ttl</code> file:</p>
+<pre data-lang="turtle"><code>:Record_88A a :SpectroscopyDatum .</code></pre>
+<p>The question held constant across all three checks below is straightforward: <strong>which records may enter master storage as verified <code>:SpectroscopyDatum</code> evidence?</strong></p>
+<h2>1. Vector Similarity and Prompt-Only Checks</h2>
+<p>Start with what most early pipelines rely on: embedding similarity over the record comments plus a prompt telling the model to extract empirical spectroscopy data.</p>
+<ul><li><strong>Input:</strong> The prose comments on <code>:Record_88A</code> and <code>:Record_44B</code>, alongside casual everyday class definitions (like <code>02a_sloppy_defs_no_axioms.ttl</code> in the repo, where <code>:SpectroscopyDatum</code> only says <em>"technical data describing the chemical composition of an inspected batch"</em>).</li><li><strong>What happens:</strong> Both comments sit right next to each other in embedding space because both discuss chemical composition, purity, and Consignment FX-204. Worse, in the published experiment, adding casual definitions actually dropped the frontier Gemini reasoning model from <strong>100.0% (9/9)</strong> on bare English labels (<code>1A</code>) down to <strong>33.3% (3/9)</strong> in reason-first RAG mode and <strong>0.0% (0/9)</strong> in conservative abstain mode (where CQ3 pulled in <code>:Record_88A</code> alongside <code>:Record_44B</code>). Meanwhile, the small <code>Qwen3-0.6B-4bit</code> edge model scored <strong>0.0% (0/15)</strong> across every single condition, and <code>Qwen3.5-35B-A3B-4bit</code> fell from <code>5/5</code> to <code>0/5</code> on CQ2 solely because <code>"matches"</code> appeared before <code>"reason"</code> in the JSON schema.</li><li><strong>Output on our gate:</strong> <code>:Record_88A</code> can still leak into master storage whenever wording is loose, prompt key ordering trips the model, or an extraction model hallucinates a type tag.</li></ul>
+<p>To be fair, strong models do read formal axioms surprisingly well. In the <code>04_clash</code> probe (3 blind trials without any reasoner error log), the frontier model spotted <code>owl:disjointWith</code> in the Turtle file and rejected <code>:Record_88A</code> <strong>3/3 times (100.0%)</strong>. That is reassuring, yet <code>"worked 3 out of 3 times in a test prompt"</code> is still a probabilistic check rather than a hard ingestion gate.</p>
+<h2>2. Open-World OWL 2 (<code>owl:disjointWith</code>) via a Reasoner</h2>
+<p>Next, apply the ontology's formal OWL 2 RL axioms from <code>03_full_bfo_axioms_and_strict_defs.ttl</code> inside a symbolic reasoner (<code>owlrl</code> in the repo):</p>
+<pre data-lang="turtle"><code>:ShippingManifest a owl:Class ;
+    rdfs:subClassOf :InspectionRecord ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            :InspectionRecord
+            [ a owl:Restriction ;
+              owl:onProperty :submittedBy ;
+              owl:someValuesFrom :Organization ]
+        )
+    ] .
+
+:SpectroscopyDatum a owl:Class ;
+    rdfs:subClassOf :InspectionRecord ;
+    owl:disjointWith :ShippingManifest ;
+    owl:equivalentClass [
+        a owl:Class ;
+        owl:intersectionOf (
+            :InspectionRecord
+            [ a owl:Restriction ;
+              owl:onProperty :outputOf ;
+              owl:someValuesFrom :RamanAssay ]
+        )
+    ] .</code></pre>
+<ul><li><strong>Plain SPARQL (no reasoner) on <code>04_clash</code>:</strong> CQ3 returns <strong><code>:Record_88A</code></strong> alone (the spoofed assertion) and misses <code>:Record_44B</code> completely because <code>:Record_44B</code> was only explicitly typed as <code>:InspectionRecord</code> prior to inference.</li><li><strong>Reasoner with <code>owl:equivalentClass</code> only (no disjointness):</strong> Inference classifies <code>:Record_44B</code> as <code>:SpectroscopyDatum</code>, so CQ3 returns <em>both</em> <code>:Record_44B</code> and <code>:Record_88A</code> as verified spectroscopy data.</li><li><strong>Reasoner with <code>owl:disjointWith</code> enabled:</strong> Because <code>:Record_88A</code> carries <code>:submittedBy :Org_Helios_Supply</code>, the reasoner infers <code>:Record_88A a :ShippingManifest</code>. Combined with the asserted <code>:Record_88A a :SpectroscopyDatum</code>, the graph flips to <code>consistent: false</code>, flagging the exact clash between <code>:ShippingManifest</code> and <code>:SpectroscopyDatum</code>. Meanwhile, <code>:Record_44B</code> classifies cleanly as <code>:SpectroscopyDatum</code> with no clash.</li></ul>
+<p>Here is the catch that trips up quite a few teams when they rely solely on OWL: <strong>OWL operates under the Open-World Assumption (OWA)</strong>. Suppose the LLM emits <code>:Record_88A a :SpectroscopyDatum</code> and simply <em>omits</em> the <code>:submittedBy :Org_Helios_Supply</code> triple (incomplete extraction happens all the time). Under Open-World OWL 2, the reasoner reports the graph <strong>consistent</strong>. It does not complain that <code>:outputOf :Assay_77</code> is missing, because under OWA an unrecorded Raman assay might simply exist somewhere outside the file.</p>
+<h2>3. Closed-World W3C SHACL Shapes at the Ingestion Gate</h2>
+<p>That blind spot is exactly why W3C SHACL sits alongside OWL rather than replacing it. SHACL works under the <strong>Closed-World Assumption (CWA)</strong>: it inspects <em>only</em> the triples actually present in your staging payload before anything touches master storage.</p>
+<p>Here is a compact SHACL shape enforcing the minimum evidence required for any incoming claim typed as <code>:SpectroscopyDatum</code> (evaluated against a staging graph that includes the assay's type assertion, such as <code>:Assay_77 a :RamanAssay</code>):</p>
+<pre data-lang="turtle"><code>@prefix :    &lt;http://leurn.co/ontologies/precursor-triage#&gt; .
+@prefix sh:  &lt;http://www.w3.org/ns/shacl#&gt; .
+
+:SpectroscopyDatumGateShape
+    a sh:NodeShape ;
+    sh:targetClass :SpectroscopyDatum ;
+    sh:property [
+        sh:path :outputOf ;
+        sh:minCount 1 ;
+        sh:class :RamanAssay ;
+        sh:message &quot;A SpectroscopyDatum must cite an :outputOf link to a typed :RamanAssay.&quot;
+    ] ;
+    sh:property [
+        sh:path :submittedBy ;
+        sh:maxCount 0 ;
+        sh:message &quot;Commercial submission (:submittedBy) cannot appear on an uncorroborated SpectroscopyDatum.&quot;
+    ] .</code></pre>
+<p>Now look at the mirrored outcome across every payload variant:</p>
+<div class="table-scroll"><table><thead><tr><th>Incoming Staging Claim</th><th>Vector / Loose Prompt</th><th>OWL 2 Reasoner (OWA)</th><th>W3C SHACL Gate (CWA)</th></tr></thead><tbody><tr><td><code>:Record_88A</code> asserting <code>:SpectroscopyDatum</code> <strong>with</strong> <code>:submittedBy :Org_Helios_Supply</code></td><td>False positive in <code>2A_sloppy</code> (<code>0/9</code> correct in strict abstain; CQ3 included <code>:Record_88A</code>)</td><td><strong>Caught</strong> (<code>consistent: false</code>; disjoint clash)</td><td><strong>Rejected</strong> (fails <code>minCount 1</code> on <code>:outputOf</code> and <code>maxCount 0</code> on <code>:submittedBy</code>)</td></tr><tr><td><code>:Record_88A</code> asserting <code>:SpectroscopyDatum</code> <strong>with <code>:submittedBy</code> omitted</strong></td><td>Can pass (missing provenance looks tidy)</td><td><strong>Silent</strong> (consistent under OWA; missing assay assumed elsewhere)</td><td><strong>Rejected</strong> (fails <code>minCount 1</code> on <code>:outputOf</code>)</td></tr><tr><td><code>:Record_44B</code> with <code>:outputOf :Assay_77</code> (<code>:RamanAssay</code>) and no <code>:submittedBy</code></td><td>Unreliable on small models (<code>0/15</code> on <code>0.6B</code>)</td><td><strong>Accepted</strong> (inferred <code>:SpectroscopyDatum</code>, consistent)</td><td><strong>Accepted</strong> (<code>sh:conforms true</code>; ready for master store)</td></tr></tbody></table></div>
+<p>Put together in a staging pipeline, the flow is deliberately plain: extract candidate JSON or RDF triples from the LLM, lift them into an isolated staging graph alongside the referenced entity types, run SHACL (closed-world completeness), run OWL 2 RL consistency checks (open-world logical disjointness), and promote to master storage only if both return clean. Everything rejected stays in a quarantine log with the exact <code>sh:ValidationReport</code> message and source span attached.</p>
+<h2>Where Prose Verification Still Fits</h2>
+<p>One honest distinction matters here. OWL disjointness and SHACL shapes catch <em>structural and ontological</em> contradictions (wrong class combinations, missing provenance links, impossible process chains). They cannot tell on their own whether an LLM faithfully read <code>"99.4% industrial glycol"</code> from a scanned PDF rather than misreading <code>"9.4%"</code> or inventing a sentence that was never in the source document.</p>
+<p>In a commercial neuro-symbolic verification pipeline (anonymised under NDA in global media and tech), combining premise-vs-claim Natural Language Inference (NLI) and Fuzzy-OWL verification over millions of LLM-extracted triples cut <strong>manual QA review overhead by 85%</strong>. NLI checks whether the text actually entails the claim; OWL and SHACL check whether that claim is allowed to exist in the domain model at all.</p>
+<h2>Practical Trade-Offs to Watch</h2>
+<p>A strict validation gate is not free maintenance, so keep two trade-offs in view:</p>
+<ul><li><strong>Over-tight <code>sh:maxCount 0</code> rules can reject legitimate future records.</strong> In our FX-204 toy ontology, <code>:submittedBy</code> is specifically reserved for commercial declarations on <code>:InspectionRecord</code>. If a real port workflow later lets an accredited external lab <em>transmit</em> a genuine Raman file, you should not drop a genuine scan on the floor; model commercial declaration separately from file transmission (for example, <code>:declaredBy</code> vs <code>:transmittedBy</code>).</li><li><strong>Keep small diagnostic probes in perspective.</strong> The <code>bfo-definitions-llm-experiment</code> repo has 12 core classes, 15 individuals, and 3 competency questions. It is meant to make failure modes visible by eye, not serve as a broad leaderboard. Run SHACL per small incoming payload (fast and deterministic) and reserve heavier OWL DL reasoning for ontology CI and batched consistency sweeps.</li></ul>
+<p>None of this stops LLMs from making mistakes occasionally. It simply stops an unverified guess from quietly rewriting your master graph before anybody notices.</p>
+<hr />
+<p><em>Written by <strong>Clément Dhollande</strong> (Clement Dhollande), Founder, Principal Ontologist &amp; Knowledge Engineer at <strong>Leurn Ltd</strong> (UK) and Chartered Linguist (CIOL <code>#59328</code>). Explore the full reproducible experiment at <a href="https://github.com/cdcc-jpg/bfo-definitions-llm-experiment" target="_blank" rel="noopener noreferrer">github.com/cdcc-jpg/bfo-definitions-llm-experiment</a>, read the companion post at <a href="/post/where-definitions-lead-ai-astray">Where Definitions Lead AI Astray</a>, or get in touch about W3C SHACL validation and verifiable GraphRAG at <a href="mailto:clement.dhollande@leurn.co">clement.dhollande@leurn.co</a> and <a href="/knowledge-engineering">https://www.leurn.co/knowledge-engineering</a>.</em></p>
+          </div>
+
+          <nav class="post-nav" aria-label="Adjacent articles">
+            <a href="/post/querying-legacy-sql-as-knowledge-graph-obda" class="post-nav-link"><span class="post-nav-dir">&larr; Newer</span><span class="post-nav-title">Querying Legacy SQL as a Knowledge Graph (OBDA) Without a Migration</span></a>
+            <a href="/post/where-definitions-lead-ai-astray" class="post-nav-link is-next"><span class="post-nav-dir">Earlier &rarr;</span><span class="post-nav-title">Where Definitions Lead AI Astray: Testing a Small BFO Ontology on Reasoners and LLMs</span></a>
+          </nav>
+          <div class="quiet-links-row">
+            <a href="/contact" class="underline-link" data-hover="true">Working on a similar problem? Start a conversation &rarr;</a>
+            <a href="/blog" class="underline-link" data-hover="true">&larr; All technical writing</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <footer class="section-band gallery-footer" id="contact-footer">
+      <div class="band-inner reveal-scroll">
+        <p class="eyebrow-quiet"><span class="idx-gold">05</span> Start a conversation</p>
+        <a href="mailto:clement.dhollande@leurn.co" class="footer-email" data-hover="true">clement.dhollande@leurn.co</a>
+        <p class="footer-scope">
+          Commission a schema audit, a domain ontology build, an OBDA or GraphRAG prototype, or a practical team workshop. Send a brief note on what you are trying to untangle, or share our
+          <a href="/_files/ugd/c685bf_b88601605b094f4991c927b42446a140.pdf" target="_blank" rel="noopener noreferrer" class="inline-gold-link">2-page Capability Statement (PDF) &#8599;</a>
+          internally.
+        </p>
+        <p class="footer-note">
+          Founded by Clément Dhollande, Principal Ontologist, Knowledge Engineer, and Chartered Linguist (CIOL #59328). Based in Kingston upon Hull, serving engineering, R&amp;D, and AI teams across London, the United Kingdom, Europe, and internationally.
+        </p>
+
+        <div class="footer-bottom">
+          <div class="footer-col">
+            <span>&copy; 2026 Leurn Ltd</span>
+            <a href="https://find-and-update.company-information.service.gov.uk/company/17063690" target="_blank" rel="noopener noreferrer" class="ui-link">Registered in England &amp; Wales (Company No. 17063690)</a>
+          </div>
+          <div class="footer-col footer-links-inline">
+            <a href="/about" class="ui-link">About</a>
+            <a href="/blog" class="ui-link">Writing</a>
+            <a href="https://github.com/cdcc-jpg" target="_blank" rel="noopener noreferrer" class="ui-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/clementdhollande/" target="_blank" rel="noopener noreferrer" class="ui-link">LinkedIn</a>
+            <a href="https://www.ciol.org.uk/member-check/profile/59328/13066" target="_blank" rel="noopener noreferrer" class="ui-link">CIOL #59328</a>
+            <a href="/privacy-policy" class="ui-link">Privacy</a>
+            <a href="/terms-and-conditions" class="ui-link">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="/assets/relief.js" defer></script>
+</body>
+</html>
