@@ -939,6 +939,11 @@ input[type="range"].leurn-scrub::-moz-range-thumb {
   gap: 36px;
 }
 
+.band-inner > .impact-grid:first-child,
+.band-inner > .col-grid-3:first-child {
+  margin-top: 0;
+}
+
 .impact-tick {
   display: block;
   width: 22px;
