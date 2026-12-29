@@ -337,18 +337,30 @@
         vec2 aspect = vec2(u_res.x / max(u_res.y, 1.0), 1.0);
         vec2 uv = v_uv;
 
-        // 1. Seamless matte cool-limestone plaster grain (2 fast taps)
-        vec2 gUV = uv * aspect * 0.78 + vec2(0.0, u_scroll * 0.24);
+        // 1. Seamless matte cool-limestone plaster grain (2 fast taps — glides naturally with scroll)
+        vec2 gUV = uv * aspect * 0.78 - vec2(0.0, u_scroll * 0.32);
         vec3 g1 = texture2D(u_grain, gUV).rgb;
         vec3 g2 = texture2D(u_grain, gUV * 2.25 + vec2(0.41, 0.27)).rgb;
         vec2 plasterSlope = (g1.gb - 0.5) * 0.44 + (g2.gb - 0.5) * 0.20;
 
         // 2. Exact leurn-mark.png SDF sculpted blind-embossed paper relief
-        // Home: right-of-center hero focal emblem; Sub-pages: quieter upper-right architectural watermark
-        float heroExit = mix(smoothstep(0.30, 0.02, u_scroll), smoothstep(0.55, 0.02, u_scroll), u_subpage);
-        float markSize = mix(min(0.76, 0.78 * aspect.x), min(0.58, 0.62 * aspect.x), u_subpage);
-        vec2 baseCenter = mix(vec2(0.71, 0.50), vec2(0.80, 0.66), u_subpage);
-        vec2 markCenter = (baseCenter + vec2(0.0, u_scroll * mix(1.45, 1.10, u_subpage))) * aspect;
+        // Stays gently visible across the entire scroll rather than fading out:
+        // - Home: large hero focal emblem -> eases into the right gallery margin beside the 680px rail
+        // - Sub-pages: refined right-margin architectural watermark gliding subtly down to the footer
+        float bodyEase = smoothstep(0.0, 0.18, u_scroll);
+        float homeSize = mix(min(0.76, 0.78 * aspect.x), min(0.64, 0.68 * aspect.x), bodyEase);
+        float subSize  = min(0.60, 0.64 * aspect.x);
+        float markSize = mix(homeSize, subSize, u_subpage);
+
+        vec2 homeCenter = vec2(
+          mix(0.71, 0.78, bodyEase),
+          mix(0.50, 0.53, bodyEase) - u_scroll * 0.08
+        );
+        vec2 subCenter = vec2(
+          0.79,
+          mix(0.62, 0.46, u_scroll)
+        );
+        vec2 markCenter = mix(homeCenter, subCenter, u_subpage) * aspect;
         vec2 mUV = (uv * aspect - markCenter) / markSize + 0.5;
 
         float inMark = step(0.0, mUV.x) * step(mUV.x, 1.0) * step(0.0, mUV.y) * step(mUV.y, 1.0);
@@ -356,8 +368,9 @@
 
         float pDist = length((uv - u_mouse) * aspect);
         float pointerCone = smoothstep(0.56, 0.05, pDist);
-        float subScale = mix(1.0, 0.66, u_subpage);
-        float reveal = (0.24 + 0.56 * pointerCone * u_active) * heroExit * u_markReady * inMark * subScale;
+        float scrollAtten = mix(mix(1.0, 0.80, bodyEase), mix(0.84, 0.76, smoothstep(0.0, 0.30, u_scroll)), u_subpage);
+        float baseAmbient = mix(0.28, 0.25, u_subpage);
+        float reveal = (baseAmbient + 0.54 * pointerCone * u_active) * scrollAtten * u_markReady * inMark;
 
         // Whisper-soft blind-embossed paper slope (matte, subtle, organic)
         vec2 markSlope = (mk.gb - 0.5) * 1.48 * reveal;
