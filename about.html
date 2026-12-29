@@ -102,11 +102,11 @@
     <!-- 01. APPROACH: From Everyday Discourse to Formal Clarity -->
     <section class="section-band" id="approach" aria-label="Approach">
       <div class="band-inner reveal-scroll">
-        <p class="eyebrow-quiet"><span class="idx-gold">01</span> How I approach this</p>
+        <p class="eyebrow-quiet"><span class="idx-gold">01</span> Background</p>
         <div class="prose-rail">
-          <h2 class="statement-serif">Translation and ontology modelling fail in the exact same way.</h2>
+          <h2 class="statement-serif">How a background in formal linguistics ended up in production data engineering.</h2>
           <p class="statement-sub">
-            If you stop at surface words (assuming two tables that share the same English column header must mean the same thing in the world), you run straight into domain <em>faux amis</em>. Separating the label from the physical thing, process, role, or record underneath is what keeps people and software on the same page.
+            Years of translating specialist documents taught me a habit that turned out to be fairly useful in enterprise schemas: never assume two departments mean the same thing just because their columns share a header. In practice, most schema bugs start out as domain <em>faux amis</em> before anyone writes a line of SPARQL.
           </p>
         </div>
 
@@ -117,28 +117,28 @@
 
         <div class="col-grid-3">
           <article class="grid-item grid-item-gold">
-            <span class="item-kicker">01 / Semantics</span>
-            <h3 class="item-title">Formal linguistics</h3>
+            <span class="item-kicker">01 / Linguistics</span>
+            <h3 class="item-title">Check how terms compose</h3>
             <p class="item-body">
-              I look at truth conditions and how words compose, so specialist terms keep their exact sense when they cross scientific, operational, and regulatory teams.
+              I look at how qualifiers, scope, and definitions behave when specialist terminology crosses between lab, regulatory, and operations teams.
             </p>
             <span class="item-meta">Chartered Linguist &middot; CIOL #59328</span>
           </article>
 
           <article class="grid-item grid-item-gold">
-            <span class="item-kicker">02 / Realism</span>
-            <h3 class="item-title">BFO 2020 realism</h3>
+            <span class="item-kicker">02 / BFO 2020</span>
+            <h3 class="item-title">Separate things from records</h3>
             <p class="item-body">
-              I separate enduring things, processes, roles, and information records so your schema models the actual domain rather than freezing yesterday&rsquo;s SQL tables.
+              Using BFO 2020 (ISO/IEC 21838-2) and OWL 2, I keep physical materials, processes, roles, and documents on distinct layers instead of freezing old SQL tables.
             </p>
             <span class="item-meta">ISO/IEC 21838-2 &middot; OWL 2</span>
           </article>
 
           <article class="grid-item grid-item-gold">
             <span class="item-kicker">03 / Delivery</span>
-            <h3 class="item-title">Hands-on engineering</h3>
+            <h3 class="item-title">Ship files your team can run</h3>
             <p class="item-body">
-              I do not stop at diagrams. I write the Turtle files, OBDA mappings, W3C SHACL gates, GraphRAG checks, and local-first tools that make the model useful.
+              I do not stop at diagrams. I write the Turtle models, OBDA mappings, W3C SHACL shapes, GraphRAG checks, and local-first tools myself.
             </p>
             <span class="item-meta">Production Data &amp; AI Systems</span>
           </article>
@@ -227,7 +227,7 @@
             <span class="item-kicker">Corporate Registry</span>
             <h3 class="item-title">Companies House</h3>
             <p class="item-body">
-              Leurn Ltd, private limited company registered in England &amp; Wales, incorporated <span class="tabular">2 March 2026</span>.
+              Leurn Ltd is registered in England &amp; Wales (incorporated <span class="tabular">2 March 2026</span>).
             </p>
             <span class="item-meta">
               <a href="https://find-and-update.company-information.service.gov.uk/company/17063690" target="_blank" rel="noopener noreferrer" class="ui-link" data-hover="true">Company #17063690 &#8599;</a>
@@ -288,7 +288,7 @@
         <p class="eyebrow-quiet"><span class="idx-gold">04</span> Get in touch</p>
         <a href="mailto:clement.dhollande@leurn.co" class="footer-email" data-hover="true">clement.dhollande@leurn.co</a>
         <p class="footer-scope">
-          If your schemas clash, your legacy SQL will not talk to your graph, or your LLM keeps inventing facts, drop me a note. You can also send our
+          If your schemas clash or you want a second pair of eyes on an OBDA or GraphRAG setup, drop me a note. You can also pass our
           <a href="/_files/ugd/c685bf_b88601605b094f4991c927b42446a140.pdf" target="_blank" rel="noopener noreferrer" class="inline-gold-link">2-page Capability Statement (PDF) &#8599;</a>
           round internally.
         </p>
