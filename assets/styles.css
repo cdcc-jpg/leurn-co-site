@@ -64,15 +64,25 @@ body {
   overflow-x: clip;
 }
 
-/* Custom cursor on fine desktop pointers — native resize cursor preserved on range sliders */
+/* Custom accessible pointer on fine desktop pointers — native OS cursors preserved on inputs, sliders & code */
 @media (hover: hover) and (pointer: fine) {
-  body.custom-cursor-on,
-  body.custom-cursor-on a,
-  body.custom-cursor-on button {
+  body.custom-cursor-on:not(.cursor-native),
+  body.custom-cursor-on:not(.cursor-native) a,
+  body.custom-cursor-on:not(.cursor-native) button,
+  body.custom-cursor-on:not(.cursor-native) summary {
     cursor: none !important;
   }
   body.custom-cursor-on input[type="range"] {
     cursor: ew-resize !important;
+  }
+  body.custom-cursor-on input:not([type="range"]),
+  body.custom-cursor-on textarea,
+  body.custom-cursor-on pre,
+  body.custom-cursor-on code {
+    cursor: text !important;
+  }
+  body.custom-cursor-on select {
+    cursor: pointer !important;
   }
 }
 
@@ -116,7 +126,10 @@ button:focus-visible {
 }
 
 /* ==========================================================================
-   Whisper-Quiet Dot Cursor (No Text Whisper, No Range-Slider Interference)
+   Accessible Architectural Reticle Pointer (Dual-Contrast Limestone + Antique Gold)
+   - Always visible at rest (9px charcoal core + light halo + 28px 4-arc antique-gold ring)
+   - Echoes leurn-mark.png 4-quadrant diagonal gap rhythm
+   - Automatically yields to native OS cursors on inputs, sliders, selects & code blocks
    ========================================================================== */
 .cursor-dot,
 .cursor-ring {
@@ -129,42 +142,120 @@ button:focus-visible {
   will-change: transform, opacity;
 }
 
-body.cursor-ready .cursor-dot { opacity: 1; }
-body.cursor-slider .cursor-dot,
-body.cursor-slider .cursor-ring { opacity: 0 !important; }
-
-.cursor-dot {
-  width: 4px;
-  height: 4px;
-  margin-left: -2px;
-  margin-top: -2px;
-  border-radius: 50%;
-  background: var(--ink);
-  transition: background-color 0.2s ease, opacity 0.2s ease;
+body.cursor-ready .cursor-dot,
+body.cursor-ready .cursor-ring {
+  opacity: 1;
 }
 
-.cursor-dot.is-hover { background: var(--gold-ink); }
+body.cursor-native .cursor-dot,
+body.cursor-native .cursor-ring {
+  opacity: 0 !important;
+}
+
+.cursor-dot {
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  margin-top: -4.5px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 1.75px solid #f5f6f7;
+  outline: 1px solid rgba(20, 22, 26, 0.28);
+  transition: width 0.2s var(--ease), height 0.2s var(--ease), margin 0.2s var(--ease), background-color 0.2s ease, opacity 0.16s ease;
+}
+
+.cursor-dot.is-hover {
+  width: 7px;
+  height: 7px;
+  margin-left: -3.5px;
+  margin-top: -3.5px;
+  background: var(--gold-ink);
+  border-color: #f8f6f0;
+  outline-color: rgba(125, 93, 34, 0.45);
+}
+
+.cursor-dot.is-down {
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  margin-top: -3px;
+  background: var(--gold-ink);
+}
 
 .cursor-ring {
-  width: 28px;
-  height: 28px;
-  margin-left: -14px;
-  margin-top: -14px;
-  border-radius: 50%;
-  border: 1px solid var(--gold-line);
-  transition: width 0.3s var(--ease), height 0.3s var(--ease), margin 0.3s var(--ease), opacity 0.22s ease, border-color 0.22s ease;
+  width: 30px;
+  height: 30px;
+  margin-left: -15px;
+  margin-top: -15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.28s var(--ease), height 0.28s var(--ease), margin 0.28s var(--ease), opacity 0.16s ease;
+}
+
+.cursor-ring svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transition: transform 0.28s var(--ease);
+}
+
+.cursor-ring .cr-halo {
+  fill: none;
+  stroke: rgba(245, 246, 247, 0.88);
+  stroke-width: 3.4;
+  stroke-linecap: round;
+  transition: stroke-opacity 0.22s ease;
+}
+
+.cursor-ring .cr-arc {
+  fill: none;
+  stroke: var(--gold-ink);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  opacity: 0.86;
+  transition: stroke 0.22s ease, stroke-width 0.22s ease, opacity 0.22s ease;
+}
+
+.cursor-ring .cr-fill {
+  fill: rgba(154, 118, 52, 0);
+  transition: fill 0.22s ease;
 }
 
 body.cursor-ready .cursor-ring.is-hover {
-  opacity: 1;
-  width: 34px;
-  height: 34px;
-  margin-left: -17px;
-  margin-top: -17px;
-  border-color: var(--gold);
+  width: 42px;
+  height: 42px;
+  margin-left: -21px;
+  margin-top: -21px;
 }
 
-@media (hover: none), (pointer: coarse) {
+.cursor-ring.is-hover .cr-arc {
+  stroke: var(--gold);
+  stroke-width: 1.65;
+  opacity: 1;
+}
+
+.cursor-ring.is-hover .cr-fill {
+  fill: rgba(154, 118, 52, 0.11);
+}
+
+.cursor-ring.is-hover svg {
+  transform: rotate(45deg);
+}
+
+body.cursor-ready .cursor-ring.is-down {
+  width: 24px;
+  height: 24px;
+  margin-left: -12px;
+  margin-top: -12px;
+}
+
+.cursor-ring.is-down .cr-fill {
+  fill: rgba(154, 118, 52, 0.18);
+}
+
+@media (hover: none), (pointer: coarse), (prefers-contrast: more), (forced-colors: active) {
   .cursor-dot, .cursor-ring { display: none !important; }
 }
 

@@ -510,9 +510,9 @@
 
   const applyHoverFromEl = (el) => {
     if (!cursorRing || !cursorDot) return;
-    const isRange = el instanceof Element && Boolean(el.closest('input[type="range"]'));
-    document.body.classList.toggle('cursor-slider', isRange);
-    const interactive = !isRange && el instanceof Element && Boolean(el.closest('a, button, .story-line, [data-hover]'));
+    const isNative = el instanceof Element && Boolean(el.closest('input, textarea, select, pre, code, [contenteditable]'));
+    document.body.classList.toggle('cursor-native', isNative);
+    const interactive = !isNative && el instanceof Element && Boolean(el.closest('a, button, summary, .story-line, [data-hover]'));
     cursorRing.classList.toggle('is-hover', interactive);
     cursorDot.classList.toggle('is-hover', interactive);
   };
@@ -604,7 +604,27 @@
     document.body.classList.toggle('is-scrolled', (window.scrollY || 0) > threshold);
   };
 
-  if (finePointer && !reducedMotion && cursorDot && cursorRing) {
+  const highContrast = window.matchMedia('(prefers-contrast: more)').matches || window.matchMedia('(forced-colors: active)').matches;
+
+  if (finePointer && !reducedMotion && !highContrast && cursorDot && cursorRing) {
+    // Inject crisp 4-arc broken antique-gold ring echoing leurn-mark.png diagonal gaps (45°/135°/225°/315°)
+    cursorRing.innerHTML =
+      '<svg viewBox="0 0 36 36" aria-hidden="true">' +
+        '<circle class="cr-fill" cx="18" cy="18" r="14.5" />' +
+        '<g class="cr-halo">' +
+          '<path d="M 11.42 5.08 A 14.5 14.5 0 0 1 24.58 5.08" />' +
+          '<path d="M 30.92 11.42 A 14.5 14.5 0 0 1 30.92 24.58" />' +
+          '<path d="M 24.58 30.92 A 14.5 14.5 0 0 1 11.42 30.92" />' +
+          '<path d="M 5.08 24.58 A 14.5 14.5 0 0 1 5.08 11.42" />' +
+        '</g>' +
+        '<g class="cr-arc">' +
+          '<path d="M 11.42 5.08 A 14.5 14.5 0 0 1 24.58 5.08" />' +
+          '<path d="M 30.92 11.42 A 14.5 14.5 0 0 1 30.92 24.58" />' +
+          '<path d="M 24.58 30.92 A 14.5 14.5 0 0 1 11.42 30.92" />' +
+          '<path d="M 5.08 24.58 A 14.5 14.5 0 0 1 5.08 11.42" />' +
+        '</g>' +
+      '</svg>';
+
     document.body.classList.add('custom-cursor-on');
 
     window.addEventListener('pointermove', (e) => {
@@ -627,10 +647,20 @@
       requestFrame();
     }, { passive: true });
 
+    window.addEventListener('pointerdown', () => {
+      cursorDot.classList.add('is-down');
+      cursorRing.classList.add('is-down');
+    }, { passive: true });
+
+    window.addEventListener('pointerup', () => {
+      cursorDot.classList.remove('is-down');
+      cursorRing.classList.remove('is-down');
+    }, { passive: true });
+
     const hideCursor = () => {
-      document.body.classList.remove('cursor-ready', 'cursor-slider');
-      cursorRing.classList.remove('is-hover');
-      cursorDot.classList.remove('is-hover');
+      document.body.classList.remove('cursor-ready', 'cursor-native');
+      cursorRing.classList.remove('is-hover', 'is-down');
+      cursorDot.classList.remove('is-hover', 'is-down');
       pointerMoved = false;
     };
     document.addEventListener('mouseleave', hideCursor);
