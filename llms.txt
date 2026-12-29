@@ -53,5 +53,8 @@ Leurn Ltd focuses on hands-on commercial delivery of formal ontologies, enterpri
 - [LinkedIn (Clément Dhollande)](https://www.linkedin.com/in/clementdhollande/)
 - [GitHub (cdcc-jpg)](https://github.com/cdcc-jpg)
 - [YouTube (@leurn_co)](https://www.youtube.com/@leurn_co)
+- [Medium (@clement.dhollande)](https://medium.com/@clement.dhollande)
+- [Substack (Clément Dhollande)](https://clementdhollande.substack.com)
+- [Himalayas Practitioner Profile](https://himalayas.app/@clementdhollande)
 - [Dev Blog](https://clementdhollande.com/dev-blog)
 - [Sitemap](https://www.leurn.co/sitemap.xml)
