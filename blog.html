@@ -75,67 +75,76 @@
       </div>
     </section>
 
-    <section class="section-band" aria-label="Published articles">
+    <section class="section-band" id="featured" aria-label="Featured articles">
       <div class="band-inner">
         <div class="filter-row" role="group" aria-label="Filter articles by topic" id="tagFilters">
-          <button type="button" class="filter-btn is-active" data-tag="All" aria-pressed="true">All (7)</button>
-          <button type="button" class="filter-btn" data-tag="BFO 2020" aria-pressed="false">BFO 2020 (4)</button>
+          <button type="button" class="filter-btn is-active" data-tag="All" aria-pressed="true">All (9)</button>
+          <button type="button" class="filter-btn" data-tag="BFO 2020" aria-pressed="false">BFO 2020 (5)</button>
           <button type="button" class="filter-btn" data-tag="OBDA" aria-pressed="false">OBDA (1)</button>
           <button type="button" class="filter-btn" data-tag="W3C SHACL" aria-pressed="false">W3C SHACL (2)</button>
-          <button type="button" class="filter-btn" data-tag="GraphRAG" aria-pressed="false">GraphRAG (2)</button>
-          <button type="button" class="filter-btn" data-tag="Linguistics" aria-pressed="false">Linguistics (1)</button>
+          <button type="button" class="filter-btn" data-tag="GraphRAG" aria-pressed="false">GraphRAG (4)</button>
+          <button type="button" class="filter-btn" data-tag="Linguistics" aria-pressed="false">Linguistics (3)</button>
           <button type="button" class="filter-btn" data-tag="Life Sciences" aria-pressed="false">Life Sciences (1)</button>
         </div>
-        <ul class="article-list" id="articleList">
-        <li class="article-entry" data-tags="ontology engineering|knowledge engineering|bfo 2020|owl 2|skos|graphrag|uk consultancy">
-          <a href="/post/hiring-an-ontologist-or-knowledge-engineer-uk">
-            <span class="article-date">26 Dec 2026</span>
-            <div>
-              <h2 class="article-entry-title">Hiring an Ontologist or Knowledge Engineer in the UK: Taxonomy, OWL 2, or GraphRAG?</h2>
-              <p class="article-excerpt">Most UK organisations that go looking for an ontologist do not start out wanting an ontology. They start out because two systems disagree on a word everyone assumed was obvious, or because a.</p>
-              <span class="article-tags">Ontology Engineering &middot; Knowledge Engineering &middot; BFO 2020 &middot; OWL 2 &middot; SKOS &middot; GraphRAG &middot; UK Consultancy</span>
-            </div>
-            <span class="article-read">6 min read</span>
-          </a>
-        </li>
-        <li class="article-entry" data-tags="obda|knowledge graph|sparql 1.1|w3c shacl|sql|r2rml|data virtualisation">
-          <a href="/post/querying-legacy-sql-as-knowledge-graph-obda">
-            <span class="article-date">26 Dec 2026</span>
-            <div>
-              <h2 class="article-entry-title">Querying Legacy SQL as a Knowledge Graph (OBDA) Without a Migration</h2>
-              <p class="article-excerpt">When an enterprise team decides it needs a knowledge graph, the conversation usually stalls on the exact same worry: nobody wants to migrate a ten-year-old operational SQL database just to try.</p>
-              <span class="article-tags">OBDA &middot; Knowledge Graph &middot; SPARQL 1.1 &middot; W3C SHACL &middot; SQL &middot; R2RML &middot; Data Virtualisation</span>
-            </div>
-            <span class="article-read">7 min read</span>
-          </a>
-        </li>
-        <li class="article-entry" data-tags="w3c shacl|owl 2|graphrag|neuro-symbolic ai|bfo 2020|llm validation|knowledge graphs">
-          <a href="/post/auditing-ai-claims-shacl-owl-disjointness">
-            <span class="article-date">26 Dec 2026</span>
-            <div>
-              <h2 class="article-entry-title">Auditing AI Claims Before Master Storage: W3C SHACL and OWL Disjointness</h2>
-              <p class="article-excerpt">Teams building GraphRAG or LLM-powered extraction pipelines usually spend a lot of energy improving prompts and swapping in bigger models. That helps up to a point, yet it leaves an awkward.</p>
-              <span class="article-tags">W3C SHACL &middot; OWL 2 &middot; GraphRAG &middot; Neuro-Symbolic AI &middot; BFO 2020 &middot; LLM Validation &middot; Knowledge Graphs</span>
-            </div>
-            <span class="article-read">7 min read</span>
-          </a>
-        </li>
+        <h2 class="eyebrow-quiet" id="featuredHeading" style="margin-bottom: 18px;">Featured</h2>
+        <ul class="article-list" id="featuredList">
         <li class="article-entry" data-tags="bfo 2020|owl 2|sparql|llm evaluation|ontology engineering|formal definitions">
           <a href="/post/where-definitions-lead-ai-astray">
             <span class="article-date">23 Nov 2026</span>
             <div>
-              <h2 class="article-entry-title">Where Definitions Lead AI Astray: Testing a Small BFO Ontology on Reasoners and LLMs</h2>
+              <h3 class="article-entry-title">Where Definitions Lead AI Astray: Testing a Small BFO Ontology on Reasoners and LLMs</h3>
               <p class="article-excerpt">Every organisation has a handful of words everyone uses and nobody ever stops to define: ask three different teams what a piece of “equipment” or a “supplier” actually is, and everyone will nod.</p>
               <span class="article-tags">BFO 2020 &middot; OWL 2 &middot; SPARQL &middot; LLM Evaluation &middot; Ontology Engineering &middot; Formal Definitions</span>
             </div>
             <span class="article-read">15 min read</span>
           </a>
         </li>
+        <li class="article-entry" data-tags="w3c shacl|owl 2|graphrag|neuro-symbolic ai|bfo 2020|llm validation|knowledge graphs">
+          <a href="/post/auditing-ai-claims-shacl-owl-disjointness">
+            <span class="article-date">26 Dec 2026</span>
+            <div>
+              <h3 class="article-entry-title">Auditing AI Claims Before Master Storage: W3C SHACL and OWL Disjointness</h3>
+              <p class="article-excerpt">Teams building GraphRAG or LLM-powered extraction pipelines usually spend a lot of energy improving prompts and swapping in bigger models. That helps up to a point, yet it leaves an awkward.</p>
+              <span class="article-tags">W3C SHACL &middot; OWL 2 &middot; GraphRAG &middot; Neuro-Symbolic AI &middot; BFO 2020 &middot; LLM Validation &middot; Knowledge Graphs</span>
+            </div>
+            <span class="article-read">7 min read</span>
+          </a>
+        </li>
+        <li class="article-entry" data-tags="obda|knowledge graph|sparql 1.1|w3c shacl|sql|r2rml|data virtualisation">
+          <a href="/post/querying-legacy-sql-as-knowledge-graph-obda">
+            <span class="article-date">26 Dec 2026</span>
+            <div>
+              <h3 class="article-entry-title">Querying Legacy SQL as a Knowledge Graph (OBDA) Without a Migration</h3>
+              <p class="article-excerpt">When an enterprise team decides it needs a knowledge graph, the conversation usually stalls on the exact same worry: nobody wants to migrate a ten-year-old operational SQL database just to try.</p>
+              <span class="article-tags">OBDA &middot; Knowledge Graph &middot; SPARQL 1.1 &middot; W3C SHACL &middot; SQL &middot; R2RML &middot; Data Virtualisation</span>
+            </div>
+            <span class="article-read">7 min read</span>
+          </a>
+        </li>
+        <li class="article-entry" data-tags="ontology engineering|knowledge engineering|bfo 2020|owl 2|skos|graphrag|uk consultancy">
+          <a href="/post/hiring-an-ontologist-or-knowledge-engineer-uk">
+            <span class="article-date">26 Dec 2026</span>
+            <div>
+              <h3 class="article-entry-title">Hiring an Ontologist or Knowledge Engineer in the UK: Taxonomy, OWL 2, or GraphRAG?</h3>
+              <p class="article-excerpt">Most UK organisations that go looking for an ontologist do not start out wanting an ontology. They start out because two systems disagree on a word everyone assumed was obvious, or because a.</p>
+              <span class="article-tags">Ontology Engineering &middot; Knowledge Engineering &middot; BFO 2020 &middot; OWL 2 &middot; SKOS &middot; GraphRAG &middot; UK Consultancy</span>
+            </div>
+            <span class="article-read">6 min read</span>
+          </a>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section-band" id="more-articles" aria-label="More articles">
+      <div class="band-inner">
+        <h2 class="eyebrow-quiet" id="moreHeading" style="margin-bottom: 18px;">More articles</h2>
+        <ul class="article-list" id="moreList">
         <li class="article-entry" data-tags="spatial ai|affordances|ontology engineering|bfo 2020|simulation ai|knowledge representation">
           <a href="/post/putting-verbs-to-objects-affordance-spatial-ai">
             <span class="article-date">7 Sep 2026</span>
             <div>
-              <h2 class="article-entry-title">Putting Verbs to Objects: An Affordance-Based Approach to Spatial AI</h2>
+              <h3 class="article-entry-title">Putting Verbs to Objects: An Affordance-Based Approach to Spatial AI</h3>
               <p class="article-excerpt">When we look at tactical sims, AI has historically been pretty straightforward: navigating from one node to another. It makes movements as path-efficient as possible, but it doesn’t take into.</p>
               <span class="article-tags">Spatial AI &middot; Affordances &middot; Ontology Engineering &middot; BFO 2020 &middot; Simulation AI &middot; Knowledge Representation</span>
             </div>
@@ -146,7 +155,7 @@
           <a href="/post/can-generated-language-ever-be-natural-discourse">
             <span class="article-date">21 Aug 2026</span>
             <div>
-              <h2 class="article-entry-title">Can Generated Language Ever Be Natural Discourse?</h2>
+              <h3 class="article-entry-title">Can Generated Language Ever Be Natural Discourse?</h3>
               <p class="article-excerpt">If you spend your days building ontologies and knowledge graphs, your job essentially boils down to relentless standardisation (1984 is</p>
               <span class="article-tags">Linguistics &middot; Discourse Analysis &middot; LLMs &middot; Semantics &middot; Formal Ontology &middot; AI &amp; Language</span>
             </div>
@@ -157,21 +166,13 @@
           <a href="/post/translating-clinical-safety-data-knowledge-graph">
             <span class="article-date">23 Feb 2026</span>
             <div>
-              <h2 class="article-entry-title">Translating Clinical Safety Data into a Financial Argument Using a Knowledge Graph</h2>
+              <h3 class="article-entry-title">Translating Clinical Safety Data into a Financial Argument Using a Knowledge Graph</h3>
               <p class="article-excerpt">Taking a new drug to a foreign market takes more than just proving it works. You have to translate those clinical outcomes into the language of local regulators and health</p>
               <span class="article-tags">Knowledge Graphs &middot; Life Sciences &middot; Biopharma &middot; Ontology Engineering &middot; Clinical Data &middot; Interoperability</span>
             </div>
             <span class="article-read">3 min read</span>
           </a>
         </li>
-        </ul>
-      </div>
-    </section>
-    <section class="section-band" id="foundations" aria-label="Foundations and role guides">
-      <div class="band-inner">
-        <h2 class="eyebrow-quiet" style="margin-bottom: 10px;">Foundations &amp; Role Guides</h2>
-        <p class="item-body" style="max-width: var(--rail-max); margin-bottom: 24px;">Plain-English background for non-specialists, hiring managers, and technical recruiters.</p>
-        <ul class="article-list">
         <li class="article-entry" data-tags="ontology engineering|knowledge engineering|knowledge graph|bfo 2020|graphrag|linguistics">
           <a href="/post/what-is-an-ontology-plain-english">
             <span class="article-date">2 Jan 2027</span>
@@ -232,7 +233,10 @@
   <script>
   (() => {
     const btns = Array.from(document.querySelectorAll('#tagFilters .filter-btn'));
-    const items = Array.from(document.querySelectorAll('#articleList .article-entry'));
+    const featuredItems = Array.from(document.querySelectorAll('#featuredList .article-entry'));
+    const moreItems = Array.from(document.querySelectorAll('#moreList .article-entry'));
+    const featuredHeading = document.getElementById('featuredHeading');
+    const moreSection = document.getElementById('more-articles');
     btns.forEach((btn) => {
       btn.addEventListener('click', () => {
         const tag = (btn.dataset.tag || 'All').toLowerCase();
@@ -241,10 +245,20 @@
           b.classList.toggle('is-active', on);
           b.setAttribute('aria-pressed', String(on));
         });
-        items.forEach((li) => {
-          const tags = (li.dataset.tags || '').split('|');
-          li.style.display = (tag === 'all' || tags.includes(tag)) ? '' : 'none';
+        let fVis = 0;
+        featuredItems.forEach((li) => {
+          const show = tag === 'all' || (li.dataset.tags || '').split('|').includes(tag);
+          li.style.display = show ? '' : 'none';
+          if (show) fVis++;
         });
+        let mVis = 0;
+        moreItems.forEach((li) => {
+          const show = tag === 'all' || (li.dataset.tags || '').split('|').includes(tag);
+          li.style.display = show ? '' : 'none';
+          if (show) mVis++;
+        });
+        if (featuredHeading) featuredHeading.style.display = fVis ? '' : 'none';
+        if (moreSection) moreSection.style.display = mVis ? '' : 'none';
         window.dispatchEvent(new Event('resize'));
       });
     });
